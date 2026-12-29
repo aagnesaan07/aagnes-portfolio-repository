@@ -1,55 +1,64 @@
 
-// PAGE LOADER
-window.addEventListener("load", () => {
+// Wait until the page is loaded
+window.addEventListener("load", function () {
     const loader = document.getElementById("loader");
 
-    setTimeout(() => {
-        loader.classList.add("hide");
+    setTimeout(function () {
+        loader.classList.add("hidden");
     }, 500);
 });
 
-// CURRENT YEAR
+
+// Automatically update footer year
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-// HEADER SCROLL EFFECT
-const header = document.getElementById("header");
-const backToTop = document.getElementById("backToTop");
 
-window.addEventListener("scroll", () => {
+// Header background on scroll
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", function () {
     if (window.scrollY > 40) {
         header.classList.add("scrolled");
     } else {
         header.classList.remove("scrolled");
     }
-
-    if (window.scrollY > 500) {
-        backToTop.classList.add("show");
-    } else {
-        backToTop.classList.remove("show");
-    }
 });
 
-// MOBILE NAVIGATION
+
+// Mobile navigation
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
+const navItems = document.querySelectorAll(".nav-link");
 
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
+function closeMenu() {
+    navLinks.classList.remove("open");
+    menuToggle.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
+}
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    document.body.classList.toggle("menu-open", isOpen);
 });
 
-document.querySelectorAll(".nav-link").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
+navItems.forEach(function (item) {
+    item.addEventListener("click", function () {
+        closeMenu();
     });
 });
 
-// SCROLL REVEAL ANIMATIONS
+
+// Reveal elements when scrolling
 const revealElements = document.querySelectorAll(".reveal");
 
 const revealObserver = new IntersectionObserver(
-    (entries, observer) => {
-        entries.forEach(entry => {
+    function (entries, observer) {
+        entries.forEach(function (entry) {
             if (entry.isIntersecting) {
                 entry.target.classList.add("visible");
                 observer.unobserve(entry.target);
@@ -61,24 +70,24 @@ const revealObserver = new IntersectionObserver(
     }
 );
 
-revealElements.forEach(element => {
+revealElements.forEach(function (element) {
     revealObserver.observe(element);
 });
 
-// ACTIVE NAVIGATION LINK
+
+// Active navigation link while scrolling
 const sections = document.querySelectorAll("main section[id]");
 
 const sectionObserver = new IntersectionObserver(
-    entries => {
-        entries.forEach(entry => {
+    function (entries) {
+        entries.forEach(function (entry) {
             if (entry.isIntersecting) {
-                document.querySelectorAll(".nav-link").forEach(link => {
+                const currentId = entry.target.getAttribute("id");
+
+                navItems.forEach(function (link) {
                     link.classList.remove("active");
 
-                    if (
-                        link.getAttribute("href") ===
-                        "#" + entry.target.id
-                    ) {
+                    if (link.getAttribute("href") === "#" + currentId) {
                         link.classList.add("active");
                     }
                 });
@@ -86,18 +95,10 @@ const sectionObserver = new IntersectionObserver(
         });
     },
     {
-        rootMargin: "-30% 0px -60% 0px"
+        rootMargin: "-35% 0px -55% 0px"
     }
 );
 
-sections.forEach(section => {
+sections.forEach(function (section) {
     sectionObserver.observe(section);
-});
-
-// BACK TO TOP
-backToTop.addEventListener("click", () => {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
 });
