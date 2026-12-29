@@ -4,26 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f7f5f0">
-    <meta name="description" content="Aagnes Aan Cherian - IMCA student, aspiring software developer and technology enthusiast. Explore my projects, skills and experience.">
-    <title>Aagnes Aan Cherian | Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Aagnes Aan Cherian, an Integrated MCA student interested in software development, cybersecurity and technology.">
+    <title>Aagnes Aan Cherian | Portfolio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Loader -->
     <div class="loader" id="loader">
-        <span>AC.</span>
+        <div class="loader-text">AC<span>.</span></div>
     </div>
 
+    <!-- Navigation -->
     <header class="header" id="header">
         <nav class="navbar container">
-            <a href="#home" class="logo">A<span>.</span>C</a>
+            <a href="#home" class="logo">AC<span>.</span></a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-                <span></span><span></span>
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
             </button>
 
             <ul class="nav-links" id="navLinks">
@@ -35,165 +41,184 @@
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="nav-cta">Let's connect ↗</a>
+            <a href="#contact" class="nav-button">Let's connect ↗</a>
         </nav>
     </header>
 
+
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- Hero -->
         <section class="hero section" id="home">
             <div class="container hero-grid">
+
                 <div class="hero-content reveal">
-                    <div class="availability">
+                    <p class="eyebrow">
                         <span class="status-dot"></span>
                         IMCA STUDENT · ASPIRING DEVELOPER
-                    </div>
+                    </p>
 
-                    <p class="hero-intro">Hello, I'm</p>
-
-                    <h1>Aagnes Aan<br>
-                        <span>Cherian.</span>
+                    <h1>
+                        Building ideas<br>
+                        into <span class="highlight">digital</span><br>
+                        experiences.
                     </h1>
 
-                    <h2 class="hero-role">
-                        Exploring technology.<br>
-                        Building meaningful solutions.
-                    </h2>
-
                     <p class="hero-description">
-                        An Integrated MCA student passionate about software
-                        development, web technologies and cybersecurity.
-                        I enjoy turning ideas into practical digital experiences
-                        and continuously learning along the way.
+                        Hello, I'm Aagnes Aan Cherian. An Integrated MCA
+                        student exploring software development, cybersecurity
+                        and the possibilities of technology.
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#projects" class="btn btn-dark">Explore my work ↗</a>
-                        <a href="#about" class="text-link">More about me ↓</a>
+                        <a href="#projects" class="primary-button">
+                            Explore my work <span>↗</span>
+                        </a>
+
+                        <a href="#about" class="text-button">
+                            More about me ↓
+                        </a>
                     </div>
 
                     <div class="hero-socials">
-                        <a href="https://github.com/aagnesaan07" target="_blank">GITHUB ↗</a>
-                        <a href="https://www.linkedin.com/" target="_blank">LINKEDIN ↗</a>
+                        <a href="https://www.linkedin.com/in/aagnes-aan-cherian-2097aa37a/"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+                        <span></span>
+                        <a href="https://github.com/aagnesaan07"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
                     </div>
                 </div>
 
                 <div class="hero-visual reveal">
-                    <div class="visual-frame">
-                        <div class="visual-top">
-                            <span>PORTFOLIO / 2026</span>
-                            <span>01 — 06</span>
-                        </div>
+                    <div class="hero-shape">
+                        <div class="hero-monogram">AC</div>
+                        <div class="hero-circle circle-one"></div>
+                        <div class="hero-circle circle-two"></div>
+                        <div class="hero-small-text">CURIOUS MIND. CREATIVE THINKER.</div>
+                    </div>
 
-                        <div class="monogram">
-                            <span>A</span>
-                            <span>C</span>
-                        </div>
-
-                        <div class="visual-bottom">
-                            <div>
-                                <small>BASED IN</small>
-                                <p>INDIA / UAE</p>
-                            </div>
-                            <div class="visual-symbol">✳</div>
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon">✳</span>
+                        <div>
+                            <strong>Always learning</strong>
+                            <small>Growing through technology</small>
                         </div>
                     </div>
-                    <div class="floating-note">
-                        <span>✦</span> Always learning, always creating.
+
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon">⌘</span>
+                        <div>
+                            <strong>Developer in progress</strong>
+                            <small>Ideas meet implementation</small>
+                        </div>
                     </div>
                 </div>
+
             </div>
 
-            <div class="hero-footer container">
-                <span>SCROLL TO DISCOVER</span>
-                <span>DESIGN · DEVELOPMENT · INNOVATION</span>
+            <div class="hero-bottom container">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+                <span>01 — 06</span>
             </div>
         </section>
 
-        <!-- ABOUT SECTION -->
+
+        <!-- About -->
         <section class="section about-section" id="about">
             <div class="container">
+
                 <div class="section-heading reveal">
-                    <span class="eyebrow">01 / GET TO KNOW ME</span>
-                    <h2>A little about <span>who I am.</span></h2>
+                    <p class="section-label">01 / ABOUT ME</p>
+                    <h2>A little about<br><span>who I am.</span></h2>
                 </div>
 
                 <div class="about-grid">
-                    <div class="about-main reveal">
-                        <p class="large-text">
-                            I believe technology is most powerful when it
-                            solves real problems and makes everyday life better.
+                    <div class="about-intro reveal">
+                        <p class="large-paragraph">
+                            I believe technology becomes meaningful when
+                            it solves real problems and makes everyday
+                            experiences better.
                         </p>
-
-                        <p>
-                            I am currently pursuing an Integrated Master of
-                            Computer Applications (IMCA) at Rajagiri College
-                            of Social Sciences, Kalamassery. My academic journey
-                            has introduced me to programming, databases,
-                            web development and the foundations of cybersecurity.
-                        </p>
-
-                        <p>
-                            Beyond academics, I enjoy exploring ideas and
-                            transforming them into practical projects. From
-                            developing educational platforms to designing
-                            community-focused digital solutions, I am interested
-                            in creating technology that has a meaningful impact.
-                        </p>
-
-                        <p>
-                            I am continuously working to strengthen my technical
-                            foundation, improve my problem-solving abilities
-                            and grow into a capable software professional.
-                        </p>
-
-                        <a href="#contact" class="underlined-link">Let's connect ↗</a>
                     </div>
 
                     <div class="about-details reveal">
-                        <div class="detail-card">
-                            <span class="detail-number">01</span>
-                            <h3>Education</h3>
-                            <p>Integrated MCA</p>
-                            <small>Rajagiri College of Social Sciences</small>
-                        </div>
+                        <p>
+                            I'm currently pursuing an Integrated Master of
+                            Computer Applications (IMCA) at Rajagiri College
+                            of Social Sciences, Kalamassery.
+                        </p>
 
-                        <div class="detail-card">
-                            <span class="detail-number">02</span>
-                            <h3>Interests</h3>
-                            <p>Software Development</p>
-                            <small>Web Technologies · Cybersecurity</small>
-                        </div>
+                        <p>
+                            My academic journey has introduced me to
+                            programming, databases, web development and
+                            cybersecurity. I enjoy exploring new technologies
+                            and applying what I learn through practical
+                            projects.
+                        </p>
 
-                        <div class="detail-card">
-                            <span class="detail-number">03</span>
-                            <h3>Approach</h3>
-                            <p>Learn. Build. Improve.</p>
-                            <small>Curiosity-driven and solution-oriented</small>
-                        </div>
+                        <p>
+                            I'm particularly interested in building useful
+                            digital solutions, improving my development
+                            skills and growing into a capable technology
+                            professional.
+                        </p>
+
+                        <a href="#contact" class="underlined-link">
+                            Get in touch <span>↗</span>
+                        </a>
                     </div>
                 </div>
+
+                <div class="about-facts reveal">
+                    <div class="fact">
+                        <span class="fact-number">01</span>
+                        <h3>Curiosity</h3>
+                        <p>Always exploring and learning.</p>
+                    </div>
+
+                    <div class="fact">
+                        <span class="fact-number">02</span>
+                        <h3>Creativity</h3>
+                        <p>Turning ideas into practical solutions.</p>
+                    </div>
+
+                    <div class="fact">
+                        <span class="fact-number">03</span>
+                        <h3>Growth</h3>
+                        <p>Learning through challenges and projects.</p>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <!-- SKILLS SECTION -->
+
+        <!-- Skills -->
         <section class="section skills-section" id="skills">
             <div class="container">
+
                 <div class="section-heading reveal">
-                    <span class="eyebrow">02 / WHAT I BRING</span>
-                    <h2>Skills & <span>expertise.</span></h2>
-                    <p>A growing toolkit built through academic learning,
-                       practical projects and continuous exploration.</p>
+                    <p class="section-label">02 / WHAT I WORK WITH</p>
+                    <h2>Skills & <span>interests.</span></h2>
+                    <p class="section-subtitle">
+                        Technologies and concepts I've explored through
+                        coursework, training and projects.
+                    </p>
                 </div>
 
                 <div class="skills-grid">
 
                     <div class="skill-card reveal">
-                        <div class="skill-icon">&lt;/&gt;</div>
+                        <div class="skill-card-top">
+                            <span class="skill-icon">⌨</span>
+                            <span class="skill-number">01</span>
+                        </div>
                         <h3>Programming</h3>
-                        <p>Building logical solutions and understanding
-                           programming fundamentals.</p>
                         <div class="skill-tags">
                             <span>Python</span>
                             <span>Java</span>
@@ -202,10 +227,11 @@
                     </div>
 
                     <div class="skill-card reveal">
-                        <div class="skill-icon">⌘</div>
+                        <div class="skill-card-top">
+                            <span class="skill-icon">◇</span>
+                            <span class="skill-number">02</span>
+                        </div>
                         <h3>Web Development</h3>
-                        <p>Creating structured, responsive and interactive
-                           web experiences.</p>
                         <div class="skill-tags">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -215,297 +241,395 @@
                     </div>
 
                     <div class="skill-card reveal">
-                        <div class="skill-icon">▤</div>
-                        <h3>Database Management</h3>
-                        <p>Working with data storage, queries and
-                           application databases.</p>
+                        <div class="skill-card-top">
+                            <span class="skill-icon">▤</span>
+                            <span class="skill-number">03</span>
+                        </div>
+                        <h3>Database & Tools</h3>
                         <div class="skill-tags">
                             <span>SQL</span>
                             <span>SQLite</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">◈</div>
-                        <h3>Development Tools</h3>
-                        <p>Exploring tools and libraries used in
-                           application development.</p>
-                        <div class="skill-tags">
                             <span>Git</span>
                             <span>GitHub</span>
-                            <span>Tkinter</span>
                             <span>openpyxl</span>
                         </div>
                     </div>
 
                     <div class="skill-card reveal">
-                        <div class="skill-icon">✳</div>
-                        <h3>Cybersecurity</h3>
-                        <p>Developing foundational knowledge of
-                           cybersecurity concepts and practices.</p>
-                        <div class="skill-tags">
-                            <span>Cybersecurity Fundamentals</span>
-                            <span>Fortinet Training</span>
+                        <div class="skill-card-top">
+                            <span class="skill-icon">◎</span>
+                            <span class="skill-number">04</span>
                         </div>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">✧</div>
-                        <h3>Professional Skills</h3>
-                        <p>Combining technical learning with
-                           interpersonal and workplace competencies.</p>
+                        <h3>Areas of Interest</h3>
                         <div class="skill-tags">
-                            <span>Communication</span>
-                            <span>Teamwork</span>
-                            <span>Problem-solving</span>
-                            <span>Adaptability</span>
-                            <span>Time Management</span>
+                            <span>Cybersecurity</span>
+                            <span>Software Development</span>
+                            <span>Problem Solving</span>
+                            <span>Technology</span>
                         </div>
                     </div>
 
                 </div>
+
+                <p class="skills-note reveal">
+                    My skills are continuously developing through academic
+                    learning and hands-on practice.
+                </p>
+
             </div>
         </section>
 
-        <!-- EXPERIENCE SECTION -->
+
+        <!-- Experience and Training -->
         <section class="section experience-section" id="experience">
             <div class="container">
+
                 <div class="section-heading reveal">
-                    <span class="eyebrow">03 / MY JOURNEY</span>
+                    <p class="section-label">03 / MY JOURNEY</p>
                     <h2>Education & <span>experience.</span></h2>
                 </div>
 
                 <div class="timeline">
 
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">ACADEMIC JOURNEY</div>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
                         <div class="timeline-content">
-                            <span class="timeline-label">EDUCATION</span>
+                            <span class="timeline-category">EDUCATION</span>
                             <h3>Integrated Master of Computer Applications</h3>
                             <h4>Rajagiri College of Social Sciences, Kalamassery</h4>
                             <p>
                                 Pursuing an integrated postgraduate programme
-                                in computer applications, with academic exposure
-                                to programming, databases, software development
-                                and computer science fundamentals.
+                                in computer applications, developing a
+                                foundation in programming, databases,
+                                software development and computing concepts.
                             </p>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">60 HOURS</div>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
                         <div class="timeline-content">
-                            <span class="timeline-label">INTERNSHIP</span>
+                            <span class="timeline-category">INTERNSHIP · 60 HOURS</span>
                             <h3>Python Programming for Application Development</h3>
-                            <h4>Kerala State Rutronix / LCC, Edakkara</h4>
+                            <h4>Kerala State Rutronix / LCC Edakkara</h4>
                             <p>
-                                Completed a 60-hour internship focused on
-                                Python application development. Gained
-                                practical experience with GUI development
-                                using Tkinter and Excel file handling
-                                using openpyxl.
+                                Completed practical training in Python
+                                application development under the guidance
+                                of Shai S. Nair.
                             </p>
-                            <div class="experience-tags">
+                            <p>
+                                Developed a GUI-Based Student Management
+                                System using Python Tkinter and openpyxl,
+                                with student information managed through
+                                an Excel workbook.
+                            </p>
+                            <div class="skill-tags">
                                 <span>Python</span>
                                 <span>Tkinter</span>
                                 <span>openpyxl</span>
+                                <span>Excel</span>
                             </div>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">ADDITIONAL LEARNING</div>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"></div>
                         <div class="timeline-content">
-                            <span class="timeline-label">CYBERSECURITY</span>
-                            <h3>Cybersecurity Learning</h3>
-                            <h4>Fortinet Training & Academic Add-on</h4>
+                            <span class="timeline-category">TRAINING</span>
+                            <h3>Cybersecurity Training</h3>
+                            <h4>Grant Thornton · Through Rajagiri College of Social Sciences</h4>
                             <p>
-                                Explored cybersecurity through Fortinet
-                                training and an additional cybersecurity
-                                learning programme alongside academic studies.
+                                Participated in cybersecurity training
+                                conducted by Grant Thornton through my
+                                college during the last two semesters.
+                                This training contributed to my exposure
+                                to cybersecurity concepts and practices.
                             </p>
+                            <span class="training-note">
+                                Academic training · No certification claimed
+                            </span>
                         </div>
-                    </div>
+                    </article>
 
                 </div>
 
-                <div class="cert-note reveal">
-                    <span>✦</span>
-                    <p>Continuously learning and expanding my knowledge
-                       through academic and independent learning.</p>
-                </div>
             </div>
         </section>
 
-        <!-- PROJECTS SECTION -->
+
+        <!-- Projects -->
         <section class="section projects-section" id="projects">
             <div class="container">
+
                 <div class="section-heading reveal">
-                    <span class="eyebrow">04 / SELECTED WORK</span>
-                    <h2>Ideas turned into <span>projects.</span></h2>
-                    <p>A selection of academic and personal projects
-                       that reflect my learning and interests.</p>
+                    <p class="section-label">04 / SELECTED WORK</p>
+                    <h2>Projects & <span>experiments.</span></h2>
+                    <p class="section-subtitle">
+                        A selection of academic and personal projects
+                        developed while learning and exploring technology.
+                    </p>
                 </div>
 
                 <div class="projects-grid">
 
-                    <article class="project-card project-featured reveal">
-                        <div class="project-visual veetil-visual">
-                            <span class="project-index">01 / WEB DEVELOPMENT</span>
-                            <div class="project-art">
-                                <span class="art-symbol">V.</span>
-                                <span>CARE BEGINS AT HOME.</span>
+                    <!-- VEETIL -->
+                    <article class="project-card project-large reveal">
+                        <div class="project-image veetil-image">
+                            <div class="project-image-top">
+                                <span>01 / PERSONAL PROJECT</span>
+                                <span>WEB DESIGN</span>
                             </div>
-                            <span class="project-category">FAMILY CARE PLATFORM</span>
+
+                            <div class="veetil-art">
+                                <div class="veetil-symbol">V.</div>
+                                <div class="veetil-art-text">
+                                    <span>CARE. CONNECT. SUPPORT.</span>
+                                    <strong>VEETIL</strong>
+                                    <small>Bringing everyday support closer.</small>
+                                </div>
+                            </div>
+
+                            <div class="project-image-bottom">
+                                <span>FAMILY · CARE · COMMUNITY</span>
+                                <span>↗</span>
+                            </div>
                         </div>
 
                         <div class="project-info">
                             <div>
                                 <h3>VEETIL</h3>
                                 <p>
-                                    A family care and neighbourhood assistance
+                                    A family care and neighbourhood support
                                     platform concept designed to connect
                                     families, elderly individuals and local
-                                    service providers through accessible
-                                    digital services.
+                                    service providers.
                                 </p>
-                            </div>
-                            <div class="project-meta">
                                 <div class="skill-tags">
                                     <span>HTML</span>
                                     <span>CSS</span>
                                     <span>JavaScript</span>
+                                    <span>MERN Concept</span>
                                 </div>
-                                <span class="project-status">FRONT-END PROTOTYPE</span>
                             </div>
+                            <span class="project-index">01</span>
                         </div>
                     </article>
 
+
+                    <!-- EduCare -->
                     <article class="project-card reveal">
-                        <div class="project-visual educare-visual">
-                            <span class="project-index">02 / SOCIAL IMPACT</span>
-                            <div class="project-art">
-                                <span class="art-symbol">E.</span>
-                                <span>LEARNING FOR EVERYONE.</span>
+                        <div class="project-image educare-image">
+                            <div class="project-image-top">
+                                <span>02 / ACADEMIC PROJECT</span>
+                                <span>EDUCATION</span>
                             </div>
-                            <span class="project-category">EDUCATION PLATFORM</span>
+
+                            <div class="educare-art">
+                                <div class="educare-circle">E</div>
+                                <h3>EduCare</h3>
+                                <p>Learning without barriers.</p>
+                                <div class="educare-lines">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <div class="project-image-bottom">
+                                <span>ACCESSIBLE LEARNING</span>
+                                <span>↗</span>
+                            </div>
                         </div>
 
                         <div class="project-info">
-                            <h3>EduCare</h3>
-                            <p>
-                                An educational platform concept focused on
-                                improving learning accessibility for rural
-                                students and children with different learning
-                                needs.
-                            </p>
-                            <div class="skill-tags">
-                                <span>Python</span>
-                                <span>Flask</span>
-                                <span>SQLite</span>
-                                <span>HTML/CSS</span>
+                            <div>
+                                <h3>EduCare</h3>
+                                <p>
+                                    An educational support platform concept
+                                    focused on making learning resources
+                                    more accessible to rural children and
+                                    learners with different needs.
+                                </p>
+                                <div class="skill-tags">
+                                    <span>Python</span>
+                                    <span>Flask</span>
+                                    <span>SQLite</span>
+                                    <span>HTML</span>
+                                </div>
                             </div>
+                            <span class="project-index">02</span>
                         </div>
                     </article>
 
+
+                    <!-- Student Management -->
                     <article class="project-card reveal">
-                        <div class="project-visual student-visual">
-                            <span class="project-index">03 / PYTHON DEVELOPMENT</span>
-                            <div class="project-art">
-                                <span class="art-symbol">01.</span>
-                                <span>ORGANISE. MANAGE. SIMPLIFY.</span>
+                        <div class="project-image student-image">
+                            <div class="project-image-top">
+                                <span>03 / INTERNSHIP PROJECT</span>
+                                <span>APPLICATION</span>
                             </div>
-                            <span class="project-category">DESKTOP APPLICATION</span>
+
+                            <div class="student-art">
+                                <div class="student-window">
+                                    <div class="window-header">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                    <div class="student-window-body">
+                                        <div class="student-sidebar"></div>
+                                        <div class="student-content">
+                                            <div class="student-heading"></div>
+                                            <div class="student-row"></div>
+                                            <div class="student-row"></div>
+                                            <div class="student-row"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-image-bottom">
+                                <span>STUDENT RECORD MANAGEMENT</span>
+                                <span>↗</span>
+                            </div>
                         </div>
 
                         <div class="project-info">
-                            <h3>Student Management System</h3>
-                            <p>
-                                A GUI-based application developed during
-                                my Python internship to manage student
-                                information with Excel-based data handling.
-                            </p>
-                            <div class="skill-tags">
-                                <span>Python</span>
-                                <span>Tkinter</span>
-                                <span>openpyxl</span>
+                            <div>
+                                <h3>Student Management System</h3>
+                                <p>
+                                    A desktop-based student management
+                                    application developed during my Python
+                                    internship, using a graphical interface
+                                    and Excel-based data handling.
+                                </p>
+                                <div class="skill-tags">
+                                    <span>Python</span>
+                                    <span>Tkinter</span>
+                                    <span>openpyxl</span>
+                                </div>
                             </div>
+                            <span class="project-index">03</span>
                         </div>
                     </article>
 
                 </div>
+
             </div>
         </section>
 
-        <!-- BEYOND CODE SECTION -->
+
+        <!-- Beyond Code -->
         <section class="section beyond-section">
             <div class="container beyond-grid">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">05 / BEYOND THE TECHNICAL</span>
-                    <h2>Growing beyond <span>code.</span></h2>
+
+                <div class="beyond-heading reveal">
+                    <p class="section-label">05 / BEYOND THE CODE</p>
+                    <h2>More than<br><span>just technology.</span></h2>
                 </div>
 
                 <div class="beyond-content reveal">
-                    <p class="large-text">
-                        Technical knowledge is only one part of becoming
-                        a well-rounded professional.
-                    </p>
                     <p>
-                        I value collaboration, clear communication,
-                        creativity and the willingness to learn.
-                        Working on academic projects has helped me
-                        understand the importance of organising ideas,
-                        working towards shared goals and approaching
-                        challenges with an open mind.
+                        I value the process of understanding a problem,
+                        exploring different approaches and finding ways
+                        to improve a solution.
                     </p>
 
-                    <div class="quality-list">
-                        <span>01 &nbsp; Communication</span>
-                        <span>02 &nbsp; Team Collaboration</span>
-                        <span>03 &nbsp; Problem-solving</span>
-                        <span>04 &nbsp; Creative Thinking</span>
-                        <span>05 &nbsp; Adaptability</span>
-                        <span>06 &nbsp; Continuous Learning</span>
+                    <div class="beyond-list">
+                        <div>
+                            <span>01</span>
+                            <h3>Continuous learning</h3>
+                        </div>
+                        <div>
+                            <span>02</span>
+                            <h3>Creative thinking</h3>
+                        </div>
+                        <div>
+                            <span>03</span>
+                            <h3>Adaptability</h3>
+                        </div>
+                        <div>
+                            <span>04</span>
+                            <h3>Problem solving</h3>
+                        </div>
                     </div>
                 </div>
+
             </div>
         </section>
 
-        <!-- CONTACT SECTION -->
+
+        <!-- Contact -->
         <section class="section contact-section" id="contact">
             <div class="container">
-                <div class="contact-inner reveal">
-                    <span class="eyebrow">06 / GET IN TOUCH</span>
-                    <h2>Have an idea?<br><span>Let's connect.</span></h2>
+
+                <div class="contact-content reveal">
+                    <p class="section-label">06 / GET IN TOUCH</p>
+
+                    <h2>
+                        Have an idea?<br>
+                        <span>Let's connect.</span>
+                    </h2>
+
                     <p>
-                        I'm always open to learning opportunities,
-                        meaningful collaborations and connecting
-                        with people in the technology industry.
+                        I'm always open to connecting with people,
+                        exploring opportunities and learning something new.
                     </p>
 
-                    <a href="mailto:YOUR_EMAIL@gmail.com"
-                       class="btn btn-light">Send me an email ↗</a>
+                    <a href="mailto:aagnesaan07@gmail.com"
+                       class="primary-button contact-button">
+                        Say hello <span>↗</span>
+                    </a>
+                </div>
 
-                    <div class="contact-links">
-                        <a href="https://github.com/aagnesaan07" target="_blank">GitHub ↗</a>
-                        <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-                        <a href="mailto:YOUR_EMAIL@gmail.com">Email ↗</a>
+                <div class="contact-details reveal">
+                    <div>
+                        <span class="contact-label">EMAIL</span>
+                        <a href="mailto:aagnesaan07@gmail.com">
+                            aagnesaan07@gmail.com
+                        </a>
+                    </div>
+
+                    <div>
+                        <span class="contact-label">LINKEDIN</span>
+                        <a href="https://www.linkedin.com/in/aagnes-aan-cherian-2097aa37a/"
+                           target="_blank" rel="noopener noreferrer">
+                            Connect on LinkedIn ↗
+                        </a>
+                    </div>
+
+                    <div>
+                        <span class="contact-label">GITHUB</span>
+                        <a href="https://github.com/aagnesaan07"
+                           target="_blank" rel="noopener noreferrer">
+                            Explore GitHub ↗
+                        </a>
                     </div>
                 </div>
+
             </div>
         </section>
 
     </main>
 
+
+    <!-- Footer -->
     <footer class="footer">
         <div class="container footer-inner">
-            <a href="#home" class="logo">A<span>.</span>C</a>
+            <a href="#home" class="logo">AC<span>.</span></a>
+
             <p>Designed & developed by Aagnes Aan Cherian.</p>
-            <span>© <span id="year"></span> ALL RIGHTS RESERVED.</span>
+
+            <a href="#home" class="back-top">
+                Back to top ↑
+            </a>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© <span id="year"></span> Aagnes Aan Cherian</span>
+            <span>BUILT WITH CURIOSITY.</span>
         </div>
     </footer>
 
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
     <script src="script.js"></script>
 </body>
