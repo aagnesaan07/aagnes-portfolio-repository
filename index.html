@@ -20,6 +20,7 @@
 
 <body>
 
+    <!-- PAGE LOADER -->
     <div class="page-loader" id="pageLoader">
         <div class="loader-inner">
             <span class="loader-name">AC<span class="lime">.</span></span>
@@ -28,9 +29,31 @@
         </div>
     </div>
 
+    <!-- LOADER FALLBACK -->
+    <script>
+        function finishPageLoading() {
+            const loader = document.getElementById("pageLoader");
+
+            if (loader) {
+                loader.classList.add("loaded");
+            }
+
+            document.querySelectorAll(".reveal").forEach(function (item) {
+                item.classList.add("visible");
+            });
+        }
+
+        window.addEventListener("load", function () {
+            setTimeout(finishPageLoading, 500);
+        });
+
+        setTimeout(finishPageLoading, 2500);
+    </script>
+
     <div class="cursor-dot" id="cursorDot"></div>
     <div class="cursor-outline" id="cursorOutline"></div>
 
+    <!-- HEADER -->
     <header class="site-header" id="siteHeader">
         <a class="brand" href="#home" aria-label="Aagnes home">
             AC<span>.</span>
@@ -54,6 +77,7 @@
         </button>
     </header>
 
+    <!-- MOBILE MENU -->
     <div class="mobile-menu" id="mobileMenu">
         <a href="#about">01 — About</a>
         <a href="#skills">02 — Expertise</a>
@@ -131,7 +155,7 @@
         </section>
 
 
-        <!-- INTRO / ABOUT -->
+        <!-- ABOUT -->
         <section class="about section-pad" id="about">
             <div class="section-top reveal">
                 <span class="section-index">01 / THE PERSON</span>
@@ -288,6 +312,7 @@
 
             <div class="journey-list">
 
+                <!-- EDUCATION -->
                 <article class="journey-entry reveal">
                     <div class="journey-side">
                         <span>EDUCATION</span>
@@ -308,6 +333,7 @@
                     <span class="journey-symbol">↗</span>
                 </article>
 
+                <!-- INTERNSHIP -->
                 <article class="journey-entry reveal">
                     <div class="journey-side">
                         <span>INTERNSHIP · 60 HOURS</span>
@@ -317,17 +343,20 @@
                     <div class="journey-main">
                         <h3>Python Programming for Application Development</h3>
                         <h4>Kerala State Rutronix / LCC Edakkara</h4>
+
                         <p>
                             Completed practical Python application
                             development training under the guidance
                             of Shai S. Nair.
                         </p>
+
                         <p>
                             Developed a GUI-Based Student Management
                             System using Tkinter and openpyxl, with
                             student records managed through an Excel
                             workbook.
                         </p>
+
                         <div class="journey-tags">
                             <span>PYTHON</span>
                             <span>TKINTER</span>
@@ -338,6 +367,7 @@
                     <span class="journey-symbol">↗</span>
                 </article>
 
+                <!-- CYBERSECURITY -->
                 <article class="journey-entry reveal">
                     <div class="journey-side">
                         <span>CYBERSECURITY TRAINING</span>
@@ -347,12 +377,14 @@
                     <div class="journey-main">
                         <h3>Cybersecurity Training</h3>
                         <h4>Grant Thornton · Through Rajagiri College</h4>
+
                         <p>
                             Participated in cybersecurity training
                             conducted by Grant Thornton through
                             Rajagiri College of Social Sciences
                             during the last two semesters.
                         </p>
+
                         <span class="training-status">
                             TRAINING EXPERIENCE · CERTIFICATES TO BE ADDED
                         </span>
@@ -393,6 +425,7 @@
                     <div class="veetil-composition">
                         <div class="veetil-orbit"></div>
                         <span class="veetil-v">V.</span>
+
                         <div class="veetil-wordmark">
                             <span>CARE · CONNECT · SUPPORT</span>
                             <strong>VEETIL</strong>
@@ -408,8 +441,10 @@
 
                 <div class="project-description">
                     <div>
-                        <span class="project-type">01 — ONGOING PROJECT</span>
+                        <span class="project-type">01 — ONGOING WEB PLATFORM PROJECT</span>
+
                         <h3>VEETIL</h3>
+
                         <p>
                             A family care and neighbourhood support
                             platform concept designed to connect
@@ -418,6 +453,7 @@
                             making everyday assistance easier to
                             discover and coordinate.
                         </p>
+
                         <div class="project-stack">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -425,6 +461,7 @@
                             <span>MERN — PLANNED DIRECTION</span>
                         </div>
                     </div>
+
                     <span class="project-index-large">01</span>
                 </div>
             </article>
@@ -440,11 +477,13 @@
 
                     <div class="educare-composition">
                         <div class="educare-mark">E</div>
+
                         <div>
                             <span>LEARNING SHOULD BE ACCESSIBLE</span>
                             <strong>EduCare</strong>
                             <small>Education with fewer barriers.</small>
                         </div>
+
                         <div class="educare-decoration">✳</div>
                     </div>
 
@@ -457,7 +496,9 @@
                 <div class="project-description">
                     <div>
                         <span class="project-type">02 — EDUCATIONAL PLATFORM</span>
+
                         <h3>EduCare</h3>
+
                         <p>
                             An educational support platform concept
                             focused on accessible learning resources
@@ -466,6 +507,7 @@
                             prototype explores multilingual content
                             and different user roles.
                         </p>
+
                         <div class="project-stack">
                             <span>PYTHON</span>
                             <span>FLASK</span>
@@ -473,6 +515,7 @@
                             <span>HTML</span>
                         </div>
                     </div>
+
                     <span class="project-index-large">02</span>
                 </div>
             </article>
@@ -492,10 +535,12 @@
                                 <i></i><i></i><i></i>
                                 <span>STUDENT RECORDS</span>
                             </div>
+
                             <div class="mock-window-body">
                                 <div class="mock-sidebar">
                                     <b></b><b></b><b></b>
                                 </div>
+
                                 <div class="mock-main">
                                     <strong>Student Management</strong>
                                     <div class="mock-line"></div>
@@ -517,7 +562,9 @@
                 <div class="project-description">
                     <div>
                         <span class="project-type">03 — DESKTOP APPLICATION</span>
+
                         <h3>Student Management System</h3>
+
                         <p>
                             A GUI-based application developed during
                             my Python internship. It uses Tkinter
@@ -525,6 +572,7 @@
                             with student information stored in an
                             Excel workbook.
                         </p>
+
                         <div class="project-stack">
                             <span>PYTHON</span>
                             <span>TKINTER</span>
@@ -532,6 +580,7 @@
                             <span>EXCEL</span>
                         </div>
                     </div>
+
                     <span class="project-index-large">03</span>
                 </div>
             </article>
@@ -579,7 +628,8 @@
                     meaningful<span class="lime">.</span>
                 </h2>
 
-                <p class="contact-plain-text">GET IN TOUCH</p>
+                <!-- SIMPLE TEXT INSTEAD OF BUTTON -->
+                <p class="contact-note">GET IN TOUCH <span>↗</span></p>
             </div>
 
             <div class="contact-links">
@@ -614,7 +664,9 @@
     <footer class="site-footer">
         <div class="footer-main">
             <a href="#home" class="footer-brand">AC<span>.</span></a>
+
             <p>Designed, developed and continuously evolving.</p>
+
             <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
         </div>
 
@@ -625,5 +677,6 @@
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
